@@ -13,8 +13,8 @@ class Solution {
         int pY = find(y);
         // parent not same
         if (pX != pY) {
-            int rankX = rank[x];
-            int rankY = rank[y];
+            int rankX = rank[pX];
+            int rankY = rank[pY];
             // same rank make any one parent, inc rank of parent being made
             if (rankX == rankY) {
                 parent[pY] = pX;
