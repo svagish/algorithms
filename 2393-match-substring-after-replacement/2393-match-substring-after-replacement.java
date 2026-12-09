@@ -5,14 +5,18 @@ class Solution {
 
         int n = s.length();
         int m = sub.length();
+        
         for (int i = 0, j = m-1; j < n; i++, j++) {
-            int k = i;
             boolean check = true;
-            while (k <= j) {
-                if (s.charAt(k) != sub.charAt(k-i) && !map[sub.charAt(k-i)][s.charAt(k)]) break;
-                k++;
+            for (int k = i; k <= j; k++) {
+                char a = sub.charAt(k-i);
+                char b = s.charAt(k); 
+                if (a != b && !map[a][b]){
+                    check = false;
+                    break;
+                } 
             }
-            if (k > j) return true; 
+            if (check) return true; 
         }
 
         return false;
