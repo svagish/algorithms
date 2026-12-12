@@ -15,12 +15,14 @@
 |  |
 | ------- |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/svagish/algorithms/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
 | [2342-minimum-average-difference](https://github.com/svagish/algorithms/tree/master/2342-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/svagish/algorithms/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/svagish/algorithms/tree/master/2393-match-substring-after-replacement) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -42,4 +44,12 @@
 |  |
 | ------- |
 | [4346-subsequence-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4346-subsequence-after-one-replacement) |
+## Math
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
