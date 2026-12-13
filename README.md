@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [1954-replace-all-digits-with-characters](https://github.com/svagish/algorithms/tree/master/1954-replace-all-digits-with-characters) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/svagish/algorithms/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2393-match-substring-after-replacement](https://github.com/svagish/algorithms/tree/master/2393-match-substring-after-replacement) |
 | [4346-subsequence-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4346-subsequence-after-one-replacement) |
