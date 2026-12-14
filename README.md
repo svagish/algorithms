@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/svagish/algorithms/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/svagish/algorithms/tree/master/2193-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 ## Array
 |  |
 | ------- |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/svagish/algorithms/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2342-minimum-average-difference](https://github.com/svagish/algorithms/tree/master/2342-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/svagish/algorithms/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/svagish/algorithms/tree/master/2393-match-substring-after-replacement) |
@@ -53,4 +55,8 @@
 |  |
 | ------- |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/svagish/algorithms/tree/master/2193-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
