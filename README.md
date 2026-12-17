@@ -27,6 +27,7 @@
 | [2388-replace-elements-in-an-array](https://github.com/svagish/algorithms/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/svagish/algorithms/tree/master/2393-match-substring-after-replacement) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/svagish/algorithms/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -69,4 +70,8 @@
 |  |
 | ------- |
 | [2103-find-all-groups-of-farmland](https://github.com/svagish/algorithms/tree/master/2103-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/svagish/algorithms/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
