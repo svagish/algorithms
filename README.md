@@ -13,6 +13,7 @@
 | ------- |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/svagish/algorithms/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/svagish/algorithms/tree/master/2193-count-fertile-pyramids-in-a-land) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/svagish/algorithms/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 ## Greedy
 |  |
 | ------- |
@@ -26,12 +27,14 @@
 | [2342-minimum-average-difference](https://github.com/svagish/algorithms/tree/master/2342-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/svagish/algorithms/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/svagish/algorithms/tree/master/2393-match-substring-after-replacement) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/svagish/algorithms/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/svagish/algorithms/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2342-minimum-average-difference](https://github.com/svagish/algorithms/tree/master/2342-minimum-average-difference) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/svagish/algorithms/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -74,4 +77,8 @@
 |  |
 | ------- |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/svagish/algorithms/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/svagish/algorithms/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
