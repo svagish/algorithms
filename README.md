@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [1954-replace-all-digits-with-characters](https://github.com/svagish/algorithms/tree/master/1954-replace-all-digits-with-characters) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/svagish/algorithms/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/svagish/algorithms/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2393-match-substring-after-replacement](https://github.com/svagish/algorithms/tree/master/2393-match-substring-after-replacement) |
 | [4346-subsequence-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4346-subsequence-after-one-replacement) |
@@ -22,6 +23,7 @@
 ## Array
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/svagish/algorithms/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/svagish/algorithms/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/svagish/algorithms/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2342-minimum-average-difference](https://github.com/svagish/algorithms/tree/master/2342-minimum-average-difference) |
@@ -51,6 +53,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/svagish/algorithms/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [4346-subsequence-after-one-replacement](https://github.com/svagish/algorithms/tree/master/4346-subsequence-after-one-replacement) |
 ## Math
 |  |
