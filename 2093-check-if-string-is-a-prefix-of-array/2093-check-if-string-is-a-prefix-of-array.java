@@ -4,14 +4,14 @@ class Solution {
         int n = s.length();
 
         for (String word : words) {
-            if (word.length() > n-i) break;
+            if (word.length() > n-i) return false;
             for (char ch : word.toCharArray()) {
-                if (i == n) break;
                 if (s.charAt(i) == ch) i++;
                 else return false;
             }
+            if (i == n) return true;
         }
 
-        return i == n;
+        return false;
     }
 }
